@@ -6,7 +6,7 @@ Healthcare and data science projects, with reflections on learning and building 
 
 Static HTML, CSS and JavaScript in `index.html`; no installation or build step is needed. Open the file in a browser to preview it.
 
-The site includes Vanga Link (Oxford Digital Health & AI Hackathon), XRPL Decode & Detect, NHS prescribing forecasting, and foetal cardiac strain analysis.
+The site includes Tiny Nature Club (wellness hackathon), Vanga Link (Oxford Digital Health & AI Hackathon), XRPL Decode & Detect, NHS prescribing forecasting, and foetal cardiac strain analysis.
 
 ## Editing
 
